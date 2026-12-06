@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "freightmath-go: Zero-Dependency Go Motor Carrier Economics, Fuel Surcharge & LTL NMFC Density Engine"
+message: "If you use freightmath-go in TMS rating, carrier settlements, or brokerage analytics, please cite Strong Tower Consulting, LLC."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Strong Tower Consulting, LLC"
+    website: "https://strongtoweronline.com/leadership/scott-elliott"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: "MIT"
+url: "https://strongtoweronline.com/calculators"
+repository-code: "https://github.com/stjmelliott/freightmath-go"
+abstract: "Zero-dependency Go library implementing deterministic motor carrier and freight brokerage calculations: DOE EIA-888 diesel fuel surcharge peg math, LTL density and July 2025 NMFC Docket 2025-1 13-tier classification, deadhead and operating ratio economics, and 49 CFR 376.12 owner-operator settlement checks."
+keywords:
+  - "golang"
+  - "freight"
+  - "trucking"
+  - "fuel-surcharge"
+  - "ltl"
+  - "nmfc"
+  - "tms"
+  - "strong-tower-consulting"
